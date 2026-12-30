@@ -1,0 +1,6 @@
+{
+  "name": "PRISM 2K27 — Telugu Ramayanam Audio Drama",
+  "description": "A 12-voice spoken Telugu Ramayanam cinematic stage-play audio drama studio and continuous player for PRISM 2K27, featuring natural dialogue across all nine scenes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
